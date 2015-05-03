@@ -66,6 +66,8 @@ The first thing to consider is what package files jspm is using for the package.
 
 #### directories.lib
 
+> Note that if you are creating an override for a third-party package, it is best not to set `directories.lib` as this is a breaking change to the package interface.
+
 If the main module files for use are all in a folder within the package, we can set this folder with the `directories.lib` option.
 
 For example, if we had the main libraries in a folder called `src`, we would write:
