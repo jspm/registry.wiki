@@ -200,3 +200,15 @@ It can also be useful to reference a package by its own name within submodules:
 We can then have internal requires to `import 'thispackage/module'` resolve correctly.
 
 Map configuration can also reference dependency submodules.
+
+We can also exclude modules entirely by mapping them to the empty module:
+
+```json
+{
+  "map": {
+    "jquery": "@empty"
+  }
+}
+```
+
+The value returned will then be a Module object with no exports.
