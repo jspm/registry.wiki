@@ -39,6 +39,8 @@ jspm install github:twbs/bootstrap -o "{ main: 'js/bootstrap', shim: { 'js/boots
 
 Once tested the exact override can then be included in the [registry with a pull request](https://github.com/jspm/registry#submitting-a-package-override).
 
+Overrides are stored in the package.json of the project under the "overrides" property so that future installs will use the same override for subsequent `jspm install` operations.
+
 The options for these overrides are described in the rest of this document.
 
 ### Prefixing Configuration
