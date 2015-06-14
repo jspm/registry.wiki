@@ -124,6 +124,8 @@ When loading packages from GitHub, the dependencies property is ignored without 
 
 Setting the registry property also determines how jspm interprets the package. For example, a GitHub package with `registry: "npm"` will, along with getting its dependencies from npm, be interpreted as CommonJS and support features like directory and JSON requires, exactly as if it had been installed from the npm endpoint to begin with.
 
+A package on GitHub with its registry property set to `registry: "jspm"` will have its dependencies treated as jspm-style dependencies.
+
 #### dependencies
 
 The dependencies in the package.json take the following form:
