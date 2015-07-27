@@ -106,6 +106,8 @@ Options are `es6`, `amd`, `cjs` and `global`.
 
 > When loading modules from `npm`, the module format is treated as `cjs` by default and no automatic detection is run. To load modules of another format you will need to override this property manually.
 
+> Module format `esm` (ECMAScript Module) currently isn't used in package.json.
+
 ### Main Entry Point
 
 #### main
