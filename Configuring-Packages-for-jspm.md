@@ -167,8 +167,6 @@ Both `deps` and `exports` are optional.
 
 The shortcut form of `"some/global": ["jquery"]` is also supported if there are no `exports`.
 
-Shims aren't limited to globals and can be used to define the dependencies for any file in a project.
-
 ### Map Configuration
 
 This configuration option is rarely used since `dependencies` covers most rewriting needs. But sometimes internal requires within a module need to be rewritten in various other ways.
