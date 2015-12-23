@@ -157,6 +157,7 @@ Packages written as globals need a shim configuration to work properly in a modu
     "some/global": {
       "deps": ["jquery"],
       "exports": "globalExportName"
+    }
   }
 }
 ```
