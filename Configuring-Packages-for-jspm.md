@@ -102,7 +102,7 @@ While jspm will detect the module format automatically and accurately in the maj
 
 #### format
 
-Options are `es6`, `amd`, `cjs` and `global`.
+Options are `esm`, `amd`, `cjs` and `global`.
 
 > When loading modules from `npm`, the module format is treated as `cjs` by default and no automatic detection is run. To load modules of another format you will need to override this property manually.
 
